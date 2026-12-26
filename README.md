@@ -36,7 +36,7 @@ which learners would have the insight. See:
 baselines, negatives reported):
 
 - [ACP-CL](https://github.com/switchfire6/ACP-CL);
-- [Planaria](https://github.com/switchfire6/planaria), whose result was a
+- Planaria (private repo), whose result was a
   calibrated negative.
 
 ## License

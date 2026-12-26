@@ -248,7 +248,7 @@ we build that activity in, and a built-in version would be a form of sleep.
 
 ```
 nautilus/
-  README.md  LICENSE  CLAUDE.md
+  README.md  LICENSE
   docs/        PROJECT_BRIEF.md, related_work.md, protocols/
   src/nautilus/
     tasks.py       rung-1 perceptual task, Number Reduction Task, self-similar rules
